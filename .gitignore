@@ -64,10 +64,26 @@ __pycache__/
 data/
 datasets/
 ersst_ascii/
-xLSTM-Mixer-main/
-TCDF/
-Timer-XL/
-chimera/
+
+# Exclude specific large data files but allow code directories
+xLSTM-Mixer-main.zip
+CESM2_*.npy
+ersst*.npy
+
+# Allow code directories but exclude large files within them
+!TCDF/
+TCDF/data/*.csv
+!Timer-XL/
+Timer-XL/figures/*.png
+!chimera/
+chimera/*.npy
+chimera/*.pth
+chimera/*.log
+!xLSTM-Mixer-main/
+xLSTM-Mixer-main/wandb/
+xLSTM-Mixer-main/outputs/
+xLSTM-Mixer-main/*.csv
+xLSTM-Mixer-main/*.log
 
 # Environment files
 .env
