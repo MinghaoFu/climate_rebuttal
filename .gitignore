@@ -1,0 +1,57 @@
+# Large files and datasets
+*.zip
+*.tar.gz
+*.h5
+*.hdf5
+*.pkl
+*.npy
+*.npz
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+*.nc
+*.netcdf
+*.asc
+
+# Climate data files
+CESM2_*.npy
+ersst*.npy
+era5_*.nc
+*.csv
+
+# Logs and outputs
+*.log
+nohup.out
+*.out
+wandb/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Data directories
+data/
+datasets/
+ersst_ascii/
+xLSTM-Mixer-main/
+TCDF/
+Timer-XL/
+chimera/
+
+# Environment files
+.env
+requirements*.txt
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
